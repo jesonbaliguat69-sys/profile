@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>System</title>
+    <link rel="stylesheet" href="style1.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"></head>
+<body>
+    <nav>
+        <div class="logo">System</div>
+            <ul class="nav-links">
+                <li><a onclick="showPage('about'); setActive(this)" href="#">About</a></li>
+                <li><a onclick="showPage('home'); setActive(this)" href="#" class="active">Home</a></li>
+                <li><a onclick="showPage('service'); setActive(this)" href="#">Service</a></li>
+                <li><a onclick="showPage('my_portfolio'); setActive(this)" href="#">Portfolio</a></li>
+            </ul>
+        <div class="btn">
+            <button class="btns" onclick="hello()">Login</button>
+        </div>
+    </nav>
+    <div id="home" class="page">
+        <h1>Home Page</h1>
+        <p>Welcome to the Home page</p>
+    </div>
+    <div id="about" class="page">
+        <h1>About us</h1>
+        <p>This system help us to do efficiently.</p>
+    </div>
+    <div id="service" class="page">
+        <h1>Our servives</h1>
+    </div>
+    <div id="my_portfolio" class="page">
+        <div class="main">
+            <div class="profile-container">
+                <div class="image-box">
+                    <div class="image-container">
+                        <div>   
+                            <img src="sonsimage.jpg"><br><br>
+                            <h1 class="info">Jeson Baliguat</h1>
+                            <p id="description">BSIT Student & Aspiring Developer</p>
+                        </div>
+                    </div>
+                </div>
+                    <div class="icons">
+                    <button class="icon-btn">
+                        <i class="fa-brands fa-github"></i>
+                    </button>
+                    <button class="icon-btn">
+                        <i class="fa-brands fa-linkedin"></i>
+                    </button>
+                    <button class="icon-btn">
+                        <i class="fa-brands fa-facebook"></i>
+                    </button>
+                    <button class="icon-btn">
+                        <i class="fa-brands fa-instagram"></i>
+                    </button>
+                </div>
+            </div>
+            <div class="about-container">
+                <p id="description">ABOUT ME</p>
+                    <h1 class="get_hiding">Get to know me</h1>
+                    <div class="line"></div><br>
+                <p class="sentence">I am a BSIT student with a passion for technology, programming.
+                        and UI/UX design. 
+                        I enjoy building practical solution that solve real world problems.
+                </p>
+                <div class="card-container">
+                    <div class="card">
+                        <div class="icon"><i class="fa-solid fa-user"></i></div>
+                        <div class="text">
+                            <h3>Name</h3>
+                            <p>Jeson Baliguat</p>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <div class="icon"><i class="fa-solid fa-school"></i></div>
+                        <div class="text">
+                            <h3>Course</h3>
+                            <p>BSIT</p>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <div class="icon"><i class="fa-solid fa-graduation-cap"></i></div>
+                        <div class="text">
+                            <h3>Education</h3>
+                            <p>Bachelore of science in Informatiopn Technology</h3>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <div class="icon"><i class="fa-solid fa-bullseye"></i></div>
+                        <div class="text">
+                            <h3>Goals</h3>
+                            <p>Become a Full-Stack Developer</p>
+                        </div>
+                    </div> 
+                    <div class="lang-txt"> <h1 class="lang-txt">Programming Languages</h1></div>
+                    <div class="languages-container">
+                        <div class="lang-card">
+                            <div class="lang-icon"> <i class="devicon-html5-plain colored"></i></div>
+                            <div class="lang-text">
+                                <p>HTML</p>
+                            </div>
+                        </div>
+                        <div class="lang-card">
+                            <div class="lang-icon"><i class="devicon-css3-plain colored"></i></div>
+                            <div class="lang-text">
+                                <p>CSS</p>
+                            </div>
+                        </div>
+                        <div class="lang-card">
+                            <div class="lang-icon"><i class="devicon-python-plain colored"></i></div>
+                            <div class="lang-text">
+                                <p>Python</p>
+                            </div>
+                        </div>
+                        <div class="lang-card">
+                            <div class="lang-icon"><i class="fa-solid fa-database"></i></div>
+                            <div class="lang-text">
+                                <p>SQL</p>
+                            </div>
+                        </div>
+                        <div class="lang-card">
+                            <div class="lang-icon"><i class="devicon-java-plain colored"></i></div>
+                            <div class="lang-text">
+                                <p>Java</p>
+                            </div>
+                        </div>
+                    </div>    
+                </div>
+
+            </div>
+            <div class="projects-container">
+                <div class="project">
+                    <div class="pro-icon"><i class="fa-brands fa-atlassian"></i></div>
+                        <div class="pro-txt">
+                            <h1>10+</h1>
+                            <p>Projects</p>
+                        </div>
+                    </div>
+                <div class="project">
+                    <div class="pro-icon"><i class="fa-brands fa-microsoft"></i></div>
+                    <div class="pro-txt">
+                        <h1>5+</h1>
+                        <p>Technologies</p>
+                    </div>
+                </div>
+                <div class="project">
+                    <div class="pro-icon"> <i class="fa-solid fa-certificate"></i></div>
+                    <div class="pro-txt">
+                        <h1>2+</h1>
+                        <p>Certification</p>
+                    </div>
+                </div>
+                <div class="project">
+                    <div class="pro-icon"><i class="fa-solid fa-laptop-file"></i></div>
+                    <div class="pro-txt">
+                        <h1>1+</h1>
+                        <p> Years Learnings</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+</body>
+<script src="script.js"></script>
+</html>
